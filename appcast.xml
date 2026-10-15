@@ -3,12 +3,27 @@
     <channel>
         <title>Hidini</title>
         <item>
+            <title>1.18</title>
+            <pubDate>Thu, 15 Oct 2026 10:39:01 +0200</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>1.18</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/paulwalczewski/hidini-releases/releases/download/v1.18/Hidini-1.18.dmg" length="5482146" type="application/octet-stream" sparkle:edSignature="5iif1YK5aeQQ/5wuoooxRZ1QVPhk/BWFi5V8AcG8w4Bbw+AWSMCCUKTFlRNYP7nMe2DmmGn3RztqugmXNZb9DQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/paulwalczewski/hidini-releases/releases/download/v1.18/Hidini19-18.delta" sparkle:deltaFrom="18" length="851738" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KHmpAWJLNoO1AqURbyDGCYfY1G74f02oKQWjsBiKcHepexmwWWD3qQ1JBy+ap8QmvZI+ub/bWDPShfiNPDl3DQ=="/>
+                <enclosure url="https://github.com/paulwalczewski/hidini-releases/releases/download/v1.18/Hidini19-17.delta" sparkle:deltaFrom="17" length="1984026" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WX8v5Vl4a3o7YdsQaJ5EBczxDIrkNITqFEDMAQdqEAWy0NTg+K5BANk1dTt8AkqKcUb2+u5zAmEIaKrgUSrBBw=="/>
+                <enclosure url="https://github.com/paulwalczewski/hidini-releases/releases/download/v1.18/Hidini19-16.delta" sparkle:deltaFrom="16" length="1983634" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WxNAopL0c/MZzQOXiWP0myU7XoePSa+e2DRa0M4o3w0Q0DaYpOl4A+Wtjnp1QERENanHAXvnHT716jOXUz3HAg=="/>
+                <enclosure url="https://github.com/paulwalczewski/hidini-releases/releases/download/v1.18/Hidini19-15.delta" sparkle:deltaFrom="15" length="1994802" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WGoo79uhjSHecfQyJDZMSoea2GXn9GhpQwbdHPUavLruA/WR5VzNEcfPZNrbhtsJygU/mJPDMjlaznJH/wmwDw=="/>
+                <enclosure url="https://github.com/paulwalczewski/hidini-releases/releases/download/v1.18/Hidini19-14.delta" sparkle:deltaFrom="14" length="2122918" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IkSDContrb8tAgj5nLxDMXvFxgqtk8GZmtK2ZVnp5/W8bnitL2DgcM678Jn0VXSSYifoIQQe9BuDBTQSzltiAw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.17</title>
             <pubDate>Tue, 13 Oct 2026 21:14:08 +0200</pubDate>
             <sparkle:version>18</sparkle:version>
             <sparkle:shortVersionString>1.17</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/paulwalczewski/hidini-releases/releases/download/v1.17/Hidini-1.17.dmg" length="5384231" type="application/octet-stream" sparkle:edSignature="/Hb4eKaXD7OQnx4t6vVjEtGXx5/X5AID/J60yiLmdvsglCjRGoQAh152nH0V1OjGZfqiTQb0LO6Bumw/uWgvCg=="/>
+            <enclosure url="https://github.com/paulwalczewski/hidini-releases/releases/download/v1.18/Hidini-1.17.dmg" length="5384231" type="application/octet-stream" sparkle:edSignature="/Hb4eKaXD7OQnx4t6vVjEtGXx5/X5AID/J60yiLmdvsglCjRGoQAh152nH0V1OjGZfqiTQb0LO6Bumw/uWgvCg=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/paulwalczewski/hidini-releases/releases/download/v1.17/Hidini18-17.delta" sparkle:deltaFrom="17" length="1872338" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qX07aw7b796G0MRN5qSk39IQbQ12W+l6rSdxusFFVHTTyQsktPn0TRjSEZVzIQJtfyITcguIPdMsHRVSlz/PBg=="/>
                 <enclosure url="https://github.com/paulwalczewski/hidini-releases/releases/download/v1.17/Hidini18-16.delta" sparkle:deltaFrom="16" length="1866882" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="v6Ew0JtIrM32/E3VpehpaJO+aGkVftgrxwxAzRqjQ/nusP/y098Tcxo8gHYtFsZk0yExlK/uvymdSb7UvPL6Dw=="/>
@@ -23,28 +38,13 @@
             <sparkle:version>17</sparkle:version>
             <sparkle:shortVersionString>1.16</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/paulwalczewski/hidini-releases/releases/download/v1.17/Hidini-1.16.dmg" length="4964580" type="application/octet-stream" sparkle:edSignature="8nVqnThVZ31GtsIPJ0O4746PjFj1Ne5+gdjU/y2nZXBZ5vfhKTSH1U0tLOG+eLFpJoQRD/O2oGYwTdIWnYEpDw=="/>
+            <enclosure url="https://github.com/paulwalczewski/hidini-releases/releases/download/v1.18/Hidini-1.16.dmg" length="4964580" type="application/octet-stream" sparkle:edSignature="8nVqnThVZ31GtsIPJ0O4746PjFj1Ne5+gdjU/y2nZXBZ5vfhKTSH1U0tLOG+eLFpJoQRD/O2oGYwTdIWnYEpDw=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/paulwalczewski/hidini-releases/releases/download/v1.16/Hidini17-16.delta" sparkle:deltaFrom="16" length="151794" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="R/bU1NVw8MH6xhg1/g1C6N6JeagRCzwsQAl/S/2JbT/+v7kp2MCM0ryTPL2WXdpfjYN45P+TxcU78O93hTVgCg=="/>
                 <enclosure url="https://github.com/paulwalczewski/hidini-releases/releases/download/v1.16/Hidini17-15.delta" sparkle:deltaFrom="15" length="514454" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="62xgAJsNRgkrBY6VR9olBPANhn3H1k5Ylmf7BhnVjinflmTqsFYDdN4gpnTlq4Xe0cF4iy5nSTRMGbKCgeRYDg=="/>
                 <enclosure url="https://github.com/paulwalczewski/hidini-releases/releases/download/v1.16/Hidini17-14.delta" sparkle:deltaFrom="14" length="997306" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pbB91SBqw0dUzrKpQz6ftriHPehM8N3T+tGOMXpo6yU1v1evsim3YuY64CHv4g/b43Ms3Bn9V9xEnL9dEb2tDA=="/>
                 <enclosure url="https://github.com/paulwalczewski/hidini-releases/releases/download/v1.16/Hidini17-13.delta" sparkle:deltaFrom="13" length="1220562" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="frKA22E+SYWxCRsM6b64gYwtcFtnmveMhiCcj4j1r7Gz4rnzggwkJE68bXjXK07qEO3GsysMl4EpXxHIIUYABA=="/>
                 <enclosure url="https://github.com/paulwalczewski/hidini-releases/releases/download/v1.16/Hidini17-12.delta" sparkle:deltaFrom="12" length="1452674" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="w2hA++XJxRctV1p/M2XruxEabJdlDpn1n0H1V6b/bB53//A5veqTXq+AqcDAbfjheGJkvxHbzkb2VFbAVsfJBQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.15</title>
-            <pubDate>Fri, 11 Sep 2026 13:31:19 +0200</pubDate>
-            <sparkle:version>16</sparkle:version>
-            <sparkle:shortVersionString>1.15</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/paulwalczewski/hidini-releases/releases/download/v1.17/Hidini-1.15.dmg" length="4964575" type="application/octet-stream" sparkle:edSignature="TKwFZkkex53TI8ZnAbZ4pY9eJgNBotrf7krMK9zlEi0R/A8VzhDlSOgoziW9F/CR1GdLbnZfvGCbups7SPSEDA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/paulwalczewski/hidini-releases/releases/download/v1.15/Hidini16-15.delta" sparkle:deltaFrom="15" length="501378" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="nFRw960QiwMeCZTUPTlUE2FAv1uIis+MqcobfDANyZxtv/jqybRclBx4cD/O4dQ0WMr73CGdBMmUAEcEKR3DDA=="/>
-                <enclosure url="https://github.com/paulwalczewski/hidini-releases/releases/download/v1.15/Hidini16-14.delta" sparkle:deltaFrom="14" length="990810" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="2d/spVP3pe01fhALs7B75kMv3AbRx5DJTR4lv2AEEotpbcE/l2S7YV9tJmxyqSR2Wd//P3TRBbVCrs5gIXb5Bw=="/>
-                <enclosure url="https://github.com/paulwalczewski/hidini-releases/releases/download/v1.15/Hidini16-13.delta" sparkle:deltaFrom="13" length="1216486" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="GdPNAWhFKpecjFxxZrOl4yy5Gy7GZNdJ5yhMLTSyYyVeTmT1K9ztBAtMXCzCec22TsoN7RCJpCxWFvlmbflEBw=="/>
-                <enclosure url="https://github.com/paulwalczewski/hidini-releases/releases/download/v1.15/Hidini16-12.delta" sparkle:deltaFrom="12" length="1448006" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mTkcqKkRpOOUkE+kSOIFTezyA6OqHJF8mMY8dguaXyL9SdLoXjr+U0vYvv0iXYkjLk6nCPd3ullQVNSeaClfCA=="/>
-                <enclosure url="https://github.com/paulwalczewski/hidini-releases/releases/download/v1.15/Hidini16-11.delta" sparkle:deltaFrom="11" length="1528350" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yedZf4XhEWz2PpIvb+ieLpUTFqy+pofJM3DFhg9xU8umJmfCLfb3NKqXfui1BpJlDHaY8YG3BA8cSM0jLnwbCg=="/>
             </sparkle:deltas>
         </item>
     </channel>
